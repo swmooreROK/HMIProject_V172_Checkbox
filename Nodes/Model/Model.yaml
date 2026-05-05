@@ -1,0 +1,11 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: CheckboxBits
+  Id: g=0218deaa1bcc10644d58de3f05b0f970
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: CheckboxOutput
+  Id: g=70ddb6edad2674189739a0a109ab2250
+  Type: BaseDataVariableType
+  DataType: Int32
